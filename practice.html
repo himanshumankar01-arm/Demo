@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: rgb(238, 238, 238);
+        }
+
+        .header {
+            font-weight: bold;
+            font-size: 35px;
+            position: absolute;
+            left: 150px;
+            top: -5px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: auto auto auto auto auto auto auto auto auto;
+            grid-template-rows: auto auto auto;
+            height: 1500px;
+            width: 85%;
+            background-color: rgb(255, 255, 255);
+            position: absolute;
+            top: 10%;
+            left: 15%;
+            gap: 40px;
+        }
+
+        .container div {
+            background-color: #ffffff;          
+            position: relative;
+            top: 100px;
+            right: 100px;
+            border: none;
+        }
+
+        .item1 {
+            grid-column-start: 1;
+            grid-column-end: 3;
+            grid-row-start: 1;
+            grid-row-end: 3;
+            height: 875px;
+            width: 400px;
+        }
+
+        .item2 {
+            grid-column-start: 3;
+            grid-column-end: 9;
+            grid-row-start: 1;
+            grid-row-end: 2;
+            height: 99%;
+        }
+
+        .item3 {
+            grid-column-start: 3;
+            grid-column-end: 5;
+            grid-row-start: 2;
+            grid-row-end: 3;
+            height: 429px;
+        }
+
+        .item4 {
+            grid-column-start: 5;
+            grid-column-end: 7;
+            grid-row-start: 2;
+            grid-row-end: 3;
+            height: 429px;
+        }
+
+        .item5 {
+            grid-column-start: 7;
+            grid-column-end: 9;
+            grid-row-start: 2;
+            grid-row-end: 3;
+
+        }
+
+        .container img {
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        #head {
+            font-size: 40px;
+            font-weight: lighter;
+            position: absolute;
+            bottom: 322px;
+            left: 20px;
+        }
+
+        #head1 {
+            font-size: 20px;
+            font-weight: lighter;
+            position: absolute;
+            left: 20px;
+            bottom: 230px;
+            right: 7%;
+        }
+
+        .a {
+            color: black;
+            position: absolute;
+            top: 200px;
+            left: 20px;
+            font-size: 25px;
+            text-decoration: none;
+
+        }
+
+        hr {
+            width: 100px;
+            position: absolute;
+            left: 20px;
+            bottom: 160px;
+        }
+
+        .text {
+            position: absolute;
+            top: 1050px;
+            left: 160px;
+        }
+
+        .text0 {
+            position: absolute;
+            top: 1100px;
+            left: 160px;
+            font-size: 19px;
+        }
+
+        .text1 {
+            position: absolute;
+            top: 1050px;
+            left: 595px;
+        }
+
+        .div1 {
+            position: absolute;
+            top: 1100px;
+            left: 595px;
+            font-size: 19px;
+        }
+
+        .text3 {
+            position: absolute;
+            top: 1050px;
+            left: 1270px;
+        }
+
+        .div3 {
+            position: absolute;
+            top: 1100px;
+            left: 1260px;
+            font-size: 19px;
+        }
+
+        .text2 {
+            position: absolute;
+            top: 1050px;
+            left: 920px;
+        }
+
+        .div2 {
+            position: absolute;
+            top: 1100px;
+            left: 920px;
+            font-size: 19px;
+        }
+
+        footer {
+            height: 400px;
+            width: 1690px;
+            background-color: rgb(0, 0, 0);
+            position: absolute;
+            top: 1300px;
+            left: -09px;
+        }
+
+        .img1 {
+            position: absolute;
+            bottom: -20px;
+            left: 650px;
+        }
+        .foot{
+            position: absolute;
+            font-size: 15px;
+            color: white;
+            top: 350px;
+            right:680px;
+        }
+        .img2{
+            position: absolute;
+            height: 80px;
+            left: 1480px;
+            bottom: 720px;
+
+        }
+    </style>
+</head>
+
+<body>
+    <p class="header">TRAVEL BLOG</p>
+    <img class="img2" src="dow.png" alt="dow">
+    <div class="container">
+        <div class="item1"><img src="item1.jpg" alt=""></div>
+        <div class="item2">
+            <p id="head">The Algarve, Portugal</p>
+            <p id="head1">While there is no denying that winter sea swimming is reserved for the fearless, there is
+                still some good surf and sun-kissed days to be had. With over 300 sunny days a year and heavily
+                discounted prices outside summer, the off-season in the Algarve is a good gamble to get your winter
+                Vitamin C.</p>
+            <p><a class="a"
+                    href="https://nicepage.com/website-templates/preview/portugal-travel-guide-56801?device=desktop">read
+                    more</a></p>
+            <hr>
+            </p>
+        </div>
+        <div class="item3"><img src="item2.jpg" alt=""></div>
+        <div class="item4"><img src="item3.jpg" alt=""></div>
+        <div class="item5" style="height: 429px;"><img src="item4.jpg" alt=""></div>
+
+    </div>
+    <h1 class="text">01</h1>
+    <p class="text0">Sed ut perspiciatis unde omnis iste natus <br>error sit
+        voluptatem accusantium <br> doloremque laudantium, totam</p>
+    <h1 class="text1">02</h1>
+    <p class="div1">Lorem ipsum dolor sit amet,<br> consectetur adipiscing elit nullam <br> nunc justo sagittis</p>
+    <h1 class="text2">03</h1>
+    <p class="div2">Lorem ipsum dolor sit amet,<br>consectetur adipiscing elit nullam <br>nunc justo sagittis</p>
+    <h1 class="text3">04</h1>
+    <p class="div3">Sed ut perspiciatis unde omnis iste natus <br> error sit voluptatem accusantium <br> doloremque
+        laudantium, totam</p>
+
+    <Footer >
+        <img class="img1" src="1.png" alt="1">
+        <p class="foot"><a href="https://nicepage.com/website-templates/preview/portugal-travel-guide-56801?device=desktop">Template</a> created with <a href="https://nicepage.com/website-templates/preview/portugal-travel-guide-56801?device=desktop">Nicepage</a>
+</p>
+    </Footer>
+
+</body>
+
+</html>
